@@ -1,5 +1,5 @@
 spring:
-    application:
-        name: digging-lp  # 프로젝트 이름
-    profiles:
-        active: dev       # 기본 활성화 프로필
+  application:
+    name: digging-api
+  profiles:
+    active: dev
